@@ -1,0 +1,23 @@
+/* Arch SigmaOS Waybar theme – Arch Green palette */
+window#waybar {
+    background: rgba(23, 154, 63, 0.8);
+    color: #d0d0d0;
+}
+module.text.text {
+    color: #d0d0d0;
+}
+module.text.background {
+    background: rgba(23, 154, 63, 0.8);
+}
+#clock {
+    color: #a5c261;
+}
+#battery {
+    color: #a5c261;
+}
+#network {
+    color: #a5c261;
+}
+#audio {
+    color: #c678dd;
+}
