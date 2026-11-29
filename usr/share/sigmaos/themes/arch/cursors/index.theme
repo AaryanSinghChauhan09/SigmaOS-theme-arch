@@ -1,0 +1,14 @@
+# SigmaOS Arch Cursor Theme
+# Arch-inspired cursor theme
+
+[Cursor Theme]
+Name=SigmaOS Arch
+Comment=Arch-inspired cursor theme for SigmaOS
+Inherits=Bibata-Modern-Amber,breeze,cursors
+
+[Cursor Theme:SigmaOS Arch]
+Directories=24x24
+
+[24x24]
+Size=24
+Type=Fixed

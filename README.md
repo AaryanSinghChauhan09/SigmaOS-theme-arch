@@ -1,19 +1,44 @@
-# SigmaOS Theme (arch)
+# SigmaOS-theme-arch
 
-> Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
+Arch-inspired SigmaOS desktop theme with blue accent colors.
 
 ## Overview
 
-SigmaOS visual theme for arch-based systems. Provides GTK themes, icon themes, fonts, and desktop environment styling.
+Provides a complete desktop theming solution for SigmaOS with Arch-inspired aesthetics. Includes configurations for Hyprland, Waybar, GTK, terminals, icons, cursors, and wallpapers.
 
-## Component Metadata
+## Components
 
-- `kind`: theme
-- `format`: source
-- `tier`: 1
-- `stability`: active
+- **Hyprland**: Window manager configuration with Arch colors
+- **Waybar**: Status bar styling with blue accents
+- **GTK 3.0/4.0**: Application theming for GTK-based apps
+- **Icons**: Papirus-Dark based icon theme
+- **Cursors**: Bibata-Modern-Amber cursor theme
+- **Wallpapers**: Blue gradient background configuration
+- **Terminals**: Foot and Alacritty color schemes
+
+## Installation
+
+```bash
+./tools-sigmaos.sh install
+```
+
+## Usage
+
+Apply the theme using `sigmaos-theme`:
+
+```bash
+sigmaos-theme apply arch
+```
+
+## Color Palette
+
+- **Background**: `#1C1C1C` (dark grey)
+- **Foreground**: `#D0D0D0` (light grey)
+- **Accent**: `#81A1C1` (muted blue)
+- **Selection**: `#4C566A` (medium grey)
 
 ## See Also
 
-- [SigmaOS-theme-generic](https://github.com/AaryanSinghChauhan09/SigmaOS-theme-generic) — Generic theme fallback
-- [SigmaOS-sigma-kernel](https://github.com/AaryanSinghChauhan09/SigmaOS-sigma-kernel) — Core kernel
+- [SigmaOS-theme-generic](https://github.com/AaryanSinghChauhan09/SigmaOS-theme-generic) — Generic theme
+- [SigmaOS-theme-debian](https://github.com/AaryanSinghChauhan09/SigmaOS-theme-debian) — Debian-specific theme
+- [SigmaOS-sigmaos-theme](https://github.com/AaryanSinghChauhan09/SigmaOS-sigmaos-theme) — Theme manager
