@@ -1,6 +1,6 @@
 ---
 name: sigmaos-theme-arch-maintenance
-description: Maintain SigmaOS-theme-arch (sigmaos): SigmaOS visual theme for arch-based systems
+description: "Maintain SigmaOS-theme-arch (sigmaos): SigmaOS visual theme for arch-based systems"
 ---
 
 # SigmaOS-theme-arch Maintenance & Parity Skill
