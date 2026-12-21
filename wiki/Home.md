@@ -4,7 +4,7 @@ SigmaOS visual theme for arch-based systems
 
 ## Overview
 
-`SigmaOS-theme-arch` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-theme-arch` — SigmaOS visual theme for arch-based systems. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
