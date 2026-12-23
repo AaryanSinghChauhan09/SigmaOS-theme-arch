@@ -3,7 +3,7 @@
 # ---
 
 [component]
-name = "sigmaos-theme-arch"
+name = "SigmaOS-theme-arch"
 kind = "theme"
 version = "1.0.0"
 format = "source"
